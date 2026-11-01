@@ -30,3 +30,5 @@
 /.screens
 /svn-release
 /playwright.screenshots.config.js
+/wc-rc
+/wc-rc.zip

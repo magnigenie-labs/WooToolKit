@@ -235,10 +235,15 @@ jobs:
       - run: npm ci
       - run: npx playwright install --with-deps chromium
       - name: Pin the WooCommerce RC
+        # wp-env names a zip plugin's folder after the file; it strips "1.2.3" but not "1.2.3-beta.1", so the
+        # beta would land in woocommerce.X-beta.N/ and "wp plugin activate woocommerce" fails. Unzip and map it.
         run: |
+          curl -sSL -o wc-rc.zip "https://downloads.wordpress.org/plugin/woocommerce.${{ needs.versions.outputs.wc_rc }}.zip"
+          rm -rf wc-rc && unzip -q wc-rc.zip -d wc-rc
           cat > .wp-env.override.json <<JSON
           { "phpVersion": "8.4",
-            "plugins": [ "https://downloads.wordpress.org/plugin/woocommerce.${{ needs.versions.outputs.wc_rc }}.zip" ] }
+            "plugins": [],
+            "mappings": { "wp-content/plugins/wootoolkit": ".", "wp-content/plugins/woocommerce": "./wc-rc/woocommerce" } }
           JSON
       - run: bash bin/ci-run.sh "wp-env start" npx wp-env start
       - run: bash bin/ci-run.sh "Seed" npm run env:seed
