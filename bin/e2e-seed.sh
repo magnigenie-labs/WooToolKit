@@ -5,7 +5,9 @@ set -euo pipefail
 wp() { npx wp-env run cli wp "$@"; }
 THEME=${E2E_THEME:-storefront}
 
-wp plugin activate woocommerce wootoolkit
+# One plugin per command: WP-CLI 3.0 silently skipped wootoolkit when both were activated together.
+wp plugin activate woocommerce
+wp plugin activate wootoolkit
 # Install the theme through WP-CLI if wp-env did not place it where WordPress expects it.
 if ! wp theme is-installed "$THEME"; then
 	wp theme list --fields=name,status
