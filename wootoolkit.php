@@ -1,6 +1,6 @@
 <?php
 /**
- * Plugin Name: B2B, Wholesale Prices & Request a Quote for WooCommerce – WooToolkit
+ * Plugin Name: B2B & Wholesale Kits for WooCommerce – WooToolkit
  * Plugin URI: https://wootoolkit.com/
  * Description: B2B tools for WooCommerce — wholesale prices, request a quote and catalog mode — plus the Classic kits.
  * Author: MagniGenie

@@ -1,4 +1,4 @@
-=== B2B, Wholesale Prices & Request a Quote for WooCommerce – WooToolkit ===
+=== B2B & Wholesale Kits for WooCommerce – WooToolkit ===
 Contributors: magnigenie, sagarseth9, kshirod-patel, dipakbbsr
 Tags: wholesale, b2b, request a quote, catalog mode, wholesale prices
 Requires at least: 6.0
@@ -8,7 +8,7 @@ Stable tag: 2.0.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-Wholesale prices, request a quote and catalog mode for WooCommerce. Built for the Cart & Checkout blocks and HPOS.
+Wholesale prices, catalog mode, request a quote, wishlist, checkout fields, variation swatches and PDF invoices. Block checkout and HPOS ready.
 
 == Description ==
 

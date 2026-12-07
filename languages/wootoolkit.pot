@@ -2,7 +2,7 @@
 # This file is distributed under the GPLv2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: B2B, Wholesale Prices & Request a Quote for WooCommerce – WooToolkit 2.0.0\n"
+"Project-Id-Version: B2B & Wholesale Kits for WooCommerce – WooToolkit 2.0.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/wootoolkit\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -16,7 +16,7 @@ msgstr ""
 
 #. Plugin Name of the plugin
 #: wootoolkit.php
-msgid "B2B, Wholesale Prices & Request a Quote for WooCommerce – WooToolkit"
+msgid "B2B & Wholesale Kits for WooCommerce – WooToolkit"
 msgstr ""
 
 #. Plugin URI of the plugin
