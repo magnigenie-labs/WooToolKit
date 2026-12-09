@@ -360,7 +360,9 @@ class Test_Variation_Swatches extends WP_UnitTestCase {
 		$this->assertStringContainsString( 'wootoolkit-swatches--radio', $html );
 		$this->assertStringContainsString( 'my-extra', $html );
 		$this->assertStringContainsString( '<span class="radio-dot"></span>', $html );
-		$this->assertStringContainsString( '<span class="wootoolkit-swatch__tooltip" aria-hidden="true"><strong>Big</strong>x</span>', $html );
+		// Allowed HTML stays, the script tag goes. WordPress 7.2's kses also drops the script's text, older versions keep it.
+		$this->assertMatchesRegularExpression( '#<span class="wootoolkit-swatch__tooltip" aria-hidden="true"><strong>Big</strong>x?</span>#', $html );
+		$this->assertStringNotContainsString( '<script', $html );
 		$this->assertSame( '#123456', Swatches::term_data( $taxonomy, 'red', get_term( $terms['red'] ), $product )['color'] );
 	}
 

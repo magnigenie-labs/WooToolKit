@@ -12,6 +12,7 @@
 		"wp-content/plugins/wootoolkit": "."
 	},
 	"config": {
+		"WP_MEMORY_LIMIT": "256M",
 		"WP_DEBUG": true,
 		"WP_DEBUG_LOG": true,
 		"WP_DEBUG_DISPLAY": false,
