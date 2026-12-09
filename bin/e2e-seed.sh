@@ -5,9 +5,18 @@ set -euo pipefail
 wp() { npx wp-env run cli wp "$@"; }
 THEME=${E2E_THEME:-storefront}
 
-# One plugin per command: WP-CLI 3.0 silently skipped wootoolkit when both were activated together.
-wp plugin activate woocommerce
-wp plugin activate wootoolkit
+# WP-CLI 3.0 can skip a plugin without a message (both at once; and wootoolkit against a WooCommerce beta),
+# so activate one at a time, check, fall back to WordPress's own activate_plugin(), and stop if it is still off.
+activate() {
+	wp plugin activate "$1" || true
+	if ! wp plugin is-active "$1"; then
+		echo "WP-CLI did not activate $1; activating through activate_plugin()."
+		wp eval "\$r = activate_plugin( '$1/$1.php' ); if ( is_wp_error( \$r ) ) { WP_CLI::error( \$r->get_error_message() ); }"
+	fi
+	wp plugin is-active "$1" || { echo "::error::$1 is not active"; exit 1; }
+}
+activate woocommerce
+activate wootoolkit
 # Install the theme through WP-CLI if wp-env did not place it where WordPress expects it.
 if ! wp theme is-installed "$THEME"; then
 	wp theme list --fields=name,status
