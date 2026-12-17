@@ -1,46 +1,71 @@
-# Copyright (C) 2026 MagniGenie
-# This file is distributed under the GPLv2 or later.
+#, fuzzy
 msgid ""
 msgstr ""
-"Project-Id-Version: B2B & Wholesale Kits for WooCommerce – WooToolkit 2.0.0\n"
-"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/wootoolkit\n"
-"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
-"Language-Team: LANGUAGE <LL@li.org>\n"
+"Project-Id-Version: B2B & Wholesale Kits for WooCommerce – WooToolkit\n"
+"POT-Creation-Date: 2026-12-17 18:59+0530\n"
+"PO-Revision-Date: 2026-12-17 18:59+0530\n"
+"Last-Translator: \n"
+"Language-Team: \n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-11-03T16:13:24+00:00\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"X-Generator: WP-CLI 2.12.0\n"
-"X-Domain: wootoolkit\n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+"X-Generator: Poedit 3.4.2\n"
+"X-Poedit-Basepath: ..\n"
+"X-Poedit-Flags-xgettext: --add-comments=translators:\n"
+"X-Poedit-WPHeader: wootoolkit.php\n"
+"X-Poedit-SourceCharset: UTF-8\n"
+"X-Poedit-KeywordsList: __;_e;_n:1,2;_x:1,2c;_ex:1,2c;_nx:4c,1,2;esc_attr__;"
+"esc_attr_e;esc_attr_x:1,2c;esc_html__;esc_html_e;esc_html_x:1,2c;_n_noop:1,2;"
+"_nx_noop:3c,1,2;__ngettext_noop:1,2\n"
+"X-Poedit-SearchPath-0: .\n"
+"X-Poedit-SearchPathExcluded-0: *.min.js\n"
 
-#. Plugin Name of the plugin
-#: wootoolkit.php
-msgid "B2B & Wholesale Kits for WooCommerce – WooToolkit"
+#: assets/js/quote-block.js:10
+msgid "Quote list and request form"
 msgstr ""
 
-#. Plugin URI of the plugin
-#: wootoolkit.php
-msgid "https://wootoolkit.com/"
+#: assets/js/quote-block.js:11
+msgid ""
+"The products a shopper added to their quote, and the form to request it."
 msgstr ""
 
-#. Description of the plugin
-#: wootoolkit.php
-msgid "B2B tools for WooCommerce — wholesale prices, request a quote and catalog mode — plus the Classic kits."
+#: assets/js/quote-block.js:19
+msgid ""
+"Quote list and request form. Shoppers see the products they added to their "
+"quote here, with the form to send the request."
 msgstr ""
 
-#. Author of the plugin
-#: wootoolkit.php
-msgid "MagniGenie"
+#: assets/js/wishlist-blocks.js:10 assets/js/wishlist-blocks.js:38
+#: src/Kits/Wishlist/Account.php:75 src/Kits/Wishlist/Frontend.php:235
+#: src/Kits/Wishlist/Frontend.php:415 src/Kits/Wishlist/Store.php:156
+#: src/Kits/Wishlist/WishlistKit.php:34 src/Kits/Wishlist/WishlistKit.php:54
+msgid "Wishlist"
 msgstr ""
 
-#. Author URI of the plugin
-#: wootoolkit.php
-msgid "https://www.magnigenie.com/"
+#: assets/js/wishlist-blocks.js:11
+msgid ""
+"The shopper's wishlist: image, name, price, stock, add to cart and remove, "
+"with a share link."
+msgstr ""
+
+#: assets/js/wishlist-blocks.js:19
+msgid "Wishlist. Shoppers see the products they saved here."
+msgstr ""
+
+#: assets/js/wishlist-blocks.js:29
+msgid "Wishlist counter"
+msgstr ""
+
+#: assets/js/wishlist-blocks.js:30
+msgid ""
+"A heart with the number of products on the shopper's wishlist, linking to "
+"the wishlist page. For headers."
 msgstr ""
 
 #: includes/wootoolkit.settings.class.php:129
-#: includes/wootoolkit.settings.class.php:166
+#: includes/wootoolkit.settings.class.php:141
+#: includes/wootoolkit.settings.class.php:176
 msgid "WooToolkit Classic kit settings"
 msgstr ""
 
@@ -48,15 +73,15 @@ msgstr ""
 msgid "WooToolkit Classic"
 msgstr ""
 
-#: includes/wootoolkit.settings.class.php:167
+#: includes/wootoolkit.settings.class.php:177
 msgid "&larr; Back to WooToolkit kits"
 msgstr ""
 
-#: includes/wootoolkit.settings.class.php:389
+#: includes/wootoolkit.settings.class.php:399
 msgid "Choose File"
 msgstr ""
 
-#: includes/wootoolkit.settings.class.php:577
+#: includes/wootoolkit.settings.class.php:587
 msgid "No kit settings available. Activate a kit first."
 msgstr ""
 
@@ -194,7 +219,10 @@ msgid "Mailchimp API Key"
 msgstr ""
 
 #: kits/wootoolkit-mailchimp/includes/admin/mailchimp-admin-settings.php:69
-msgid "Enter your mailchimp api key. To find your API Key <a href=\"http://kb.mailchimp.com/accounts/management/about-api-keys\" target=\"_blank\">click here</a>"
+msgid ""
+"Enter your mailchimp api key. To find your API Key <a href=\"http://kb."
+"mailchimp.com/accounts/management/about-api-keys\" target=\"_blank\">click "
+"here</a>"
 msgstr ""
 
 #: kits/wootoolkit-mailchimp/includes/admin/mailchimp-admin-settings.php:72
@@ -202,7 +230,10 @@ msgid "Mailchimp list id"
 msgstr ""
 
 #: kits/wootoolkit-mailchimp/includes/admin/mailchimp-admin-settings.php:75
-msgid "Enter the mailchimp list id you want to use for subscription. To find your List id <a href=\"http://kb.mailchimp.com/lists/managing-subscribers/find-your-list-id\" target=\"_blank\">click here</a>"
+msgid ""
+"Enter the mailchimp list id you want to use for subscription. To find your "
+"List id <a href=\"http://kb.mailchimp.com/lists/managing-subscribers/find-"
+"your-list-id\" target=\"_blank\">click here</a>"
 msgstr ""
 
 #: kits/wootoolkit-mailchimp/includes/admin/mailchimp-admin-settings.php:78
@@ -210,7 +241,9 @@ msgid "Double Opt-In"
 msgstr ""
 
 #: kits/wootoolkit-mailchimp/includes/admin/mailchimp-admin-settings.php:82
-msgid "If enabled, customers will receive an email prompting them to confirm their subscription to the list above."
+msgid ""
+"If enabled, customers will receive an email prompting them to confirm their "
+"subscription to the list above."
 msgstr ""
 
 #: kits/wootoolkit-mailchimp/includes/admin/mailchimp-admin-settings.php:85
@@ -260,7 +293,9 @@ msgid "New Default Sorting Label"
 msgstr ""
 
 #: kits/wootoolkit-product-sorting-options/includes/class-admin-settings.php:71
-msgid "If desired, enter a new name for the default sorting option, e.g., &quot;Our Sorting&quot;"
+msgid ""
+"If desired, enter a new name for the default sorting option, e.g., &quot;Our "
+"Sorting&quot;"
 msgstr ""
 
 #: kits/wootoolkit-product-sorting-options/includes/class-admin-settings.php:74
@@ -268,7 +303,9 @@ msgid "Add Product Sorting:"
 msgstr ""
 
 #: kits/wootoolkit-product-sorting-options/includes/class-admin-settings.php:75
-msgid "Select sorting options to add to your shop. \"Available Stock\" sorts products with the most stock first."
+msgid ""
+"Select sorting options to add to your shop. \"Available Stock\" sorts "
+"products with the most stock first."
 msgstr ""
 
 #: kits/wootoolkit-product-sorting-options/includes/class-admin-settings.php:79
@@ -368,7 +405,8 @@ msgid "HTTP method"
 msgstr ""
 
 #: kits/wootoolkit-products-per-page/includes/admin/products-per-page-admin-settings.php:105
-msgid "GET sends the products per page via the url, POST does this on the background"
+msgid ""
+"GET sends the products per page via the url, POST does this on the background"
 msgstr ""
 
 #: kits/wootoolkit-products-per-page/includes/admin/products-per-page-admin-settings.php:110
@@ -386,13 +424,16 @@ msgid "%s products per page"
 msgstr ""
 
 #: kits/wootoolkit-products-per-page/includes/products-per-page-front-end.php:118
-#: src/Admin/KitsPage.php:324
-#: src/Admin/KitsPage.php:331
+#: src/Admin/KitsPage.php:324 src/Admin/KitsPage.php:331
 msgid "All"
 msgstr ""
 
 #: kits/wootoolkit-sequential-order-numbers/wootoolkit-sequential-order-numbers.php:46
-msgid "WooToolkit Sequential Order Numbers does not support High-Performance Order Storage (HPOS) yet, so it is paused. Deactivate the kit, or switch order storage to \"WordPress posts storage\" under WooCommerce > Settings > Advanced > Features."
+msgid ""
+"WooToolkit Sequential Order Numbers does not support High-Performance Order "
+"Storage (HPOS) yet, so it is paused. Deactivate the kit, or switch order "
+"storage to \"WordPress posts storage\" under WooCommerce > Settings > "
+"Advanced > Features."
 msgstr ""
 
 #: kits/wootoolkit-woo-customizer/includes/class-admin-customizer-settings.php:36
@@ -408,7 +449,8 @@ msgid "Simple Product"
 msgstr ""
 
 #: kits/wootoolkit-woo-customizer/includes/class-admin-customizer-settings.php:60
-msgid "Changes the add to cart button text for simple products on all loop pages"
+msgid ""
+"Changes the add to cart button text for simple products on all loop pages"
 msgstr ""
 
 #: kits/wootoolkit-woo-customizer/includes/class-admin-customizer-settings.php:65
@@ -416,7 +458,8 @@ msgid "Variable Product"
 msgstr ""
 
 #: kits/wootoolkit-woo-customizer/includes/class-admin-customizer-settings.php:66
-msgid "Changes the add to cart button text for variable products on all loop pages"
+msgid ""
+"Changes the add to cart button text for variable products on all loop pages"
 msgstr ""
 
 #: kits/wootoolkit-woo-customizer/includes/class-admin-customizer-settings.php:71
@@ -424,7 +467,8 @@ msgid "Grouped Product"
 msgstr ""
 
 #: kits/wootoolkit-woo-customizer/includes/class-admin-customizer-settings.php:72
-msgid "Changes the add to cart button text for grouped products on all loop pages"
+msgid ""
+"Changes the add to cart button text for grouped products on all loop pages"
 msgstr ""
 
 #: kits/wootoolkit-woo-customizer/includes/class-admin-customizer-settings.php:77
@@ -432,7 +476,9 @@ msgid "Out of Stock Product"
 msgstr ""
 
 #: kits/wootoolkit-woo-customizer/includes/class-admin-customizer-settings.php:78
-msgid "Changes the add to cart button text for out of stock products on all loop pages"
+msgid ""
+"Changes the add to cart button text for out of stock products on all loop "
+"pages"
 msgstr ""
 
 #: kits/wootoolkit-woo-customizer/includes/class-admin-customizer-settings.php:83
@@ -490,7 +536,9 @@ msgid "All Product Types"
 msgstr ""
 
 #: kits/wootoolkit-woo-customizer/includes/class-admin-customizer-settings.php:126
-msgid "Changes the Add to Cart button text on the single product page for all product type"
+msgid ""
+"Changes the Add to Cart button text on the single product page for all "
+"product type"
 msgstr ""
 
 #: kits/wootoolkit-woo-customizer/includes/class-admin-customizer-settings.php:131
@@ -498,7 +546,8 @@ msgid "Must be logged in text"
 msgstr ""
 
 #: kits/wootoolkit-woo-customizer/includes/class-admin-customizer-settings.php:132
-msgid "Changes the message displayed when a customer must be logged in to checkout"
+msgid ""
+"Changes the message displayed when a customer must be logged in to checkout"
 msgstr ""
 
 #: kits/wootoolkit-woo-customizer/includes/class-admin-customizer-settings.php:137
@@ -538,7 +587,8 @@ msgid "Tax Label"
 msgstr ""
 
 #: kits/wootoolkit-woo-customizer/includes/class-admin-customizer-settings.php:168
-msgid "Changes the Taxes label. Defaults to Tax for USA, VAT for European countries"
+msgid ""
+"Changes the Taxes label. Defaults to Tax for USA, VAT for European countries"
 msgstr ""
 
 #: kits/wootoolkit-woo-customizer/includes/class-admin-customizer-settings.php:173
@@ -546,7 +596,9 @@ msgid "Including Tax Label"
 msgstr ""
 
 #: kits/wootoolkit-woo-customizer/includes/class-admin-customizer-settings.php:174
-msgid "Changes the Including Taxes label. Defaults to Inc. tax for USA, Inc. VAT for European countries"
+msgid ""
+"Changes the Including Taxes label. Defaults to Inc. tax for USA, Inc. VAT "
+"for European countries"
 msgstr ""
 
 #: kits/wootoolkit-woo-customizer/includes/class-admin-customizer-settings.php:179
@@ -554,7 +606,9 @@ msgid "Excluding Tax Label"
 msgstr ""
 
 #: kits/wootoolkit-woo-customizer/includes/class-admin-customizer-settings.php:180
-msgid "Changes the Excluding Taxes label. Defaults to Exc. tax for USA, Exc. VAT for European countries"
+msgid ""
+"Changes the Excluding Taxes label. Defaults to Exc. tax for USA, Exc. VAT "
+"for European countries"
 msgstr ""
 
 #: kits/wootoolkit-woo-customizer/includes/class-admin-customizer-settings.php:185
@@ -562,26 +616,27 @@ msgid "Placeholder Image source"
 msgstr ""
 
 #: kits/wootoolkit-woo-customizer/includes/class-admin-customizer-settings.php:186
-msgid "Change the default placeholder image by setting this to a valid image URL"
+msgid ""
+"Change the default placeholder image by setting this to a valid image URL"
 msgstr ""
 
-#: src/Admin/Admin.php:129
-#: src/Admin/KitsPage.php:498
-#: src/Admin/KitsPage.php:500
-#: src/Admin/Menu.php:91
-#: src/Admin/Screen.php:85
-#: src/Admin/Screen.php:418
-#: src/Admin/SettingsPage.php:539
+#: src/Admin/Admin.php:129 src/Admin/KitsPage.php:498
+#: src/Admin/KitsPage.php:500 src/Admin/Menu.php:91 src/Admin/Screen.php:85
+#: src/Admin/Screen.php:418 src/Admin/SettingsPage.php:539
 #: src/Admin/SettingsPage.php:650
 msgid "Settings"
 msgstr ""
 
 #: src/Admin/Admin.php:140
-msgid "WooToolkit needs WooCommerce. Install and activate WooCommerce to use its kits."
+msgid ""
+"WooToolkit needs WooCommerce. Install and activate WooCommerce to use its "
+"kits."
 msgstr ""
 
 #: src/Admin/Admin.php:151
-msgid "WooToolkit 2.0: your kits and their settings have moved to the new WooToolkit menu. Everything you had switched on is still on."
+msgid ""
+"WooToolkit 2.0: your kits and their settings have moved to the new "
+"WooToolkit menu. Everything you had switched on is still on."
 msgstr ""
 
 #: src/Admin/Admin.php:153
@@ -595,19 +650,16 @@ msgid "needs the %s kit."
 msgstr ""
 
 #. translators: %s: kit name
-#: src/Admin/DashboardPage.php:59
-#: src/Admin/KitSettingsPage.php:329
+#: src/Admin/DashboardPage.php:59 src/Admin/KitSettingsPage.php:329
 #, php-format
 msgid "Switch on %s"
 msgstr ""
 
-#. translators: %s: kit name
 #: src/Admin/DashboardPage.php:59
 msgid "Open Kits"
 msgstr ""
 
-#: src/Admin/DashboardPage.php:97
-#: src/Admin/KitsPage.php:591
+#: src/Admin/DashboardPage.php:97 src/Admin/KitsPage.php:591
 msgid "WooToolkit Pro"
 msgstr ""
 
@@ -637,10 +689,8 @@ msgstr ""
 msgid "Free kits update with the WooToolkit plugin."
 msgstr ""
 
-#: src/Admin/DashboardPage.php:174
-#: src/Admin/HelpPage.php:130
-#: src/Admin/KitSettingsPage.php:192
-#: src/Admin/KitsPage.php:343
+#: src/Admin/DashboardPage.php:174 src/Admin/HelpPage.php:130
+#: src/Admin/KitSettingsPage.php:192 src/Admin/KitsPage.php:343
 #: src/Admin/SettingsPage.php:529
 msgid "Sorry, you are not allowed to access this page."
 msgstr ""
@@ -674,8 +724,7 @@ msgid "Browse kits"
 msgstr ""
 
 #. translators: 1: kits on, 2: registered kits
-#: src/Admin/DashboardPage.php:208
-#: src/Admin/HelpPage.php:78
+#: src/Admin/DashboardPage.php:208 src/Admin/HelpPage.php:78
 msgid "Kits on"
 msgstr ""
 
@@ -707,8 +756,7 @@ msgstr ""
 msgid "What this means"
 msgstr ""
 
-#: src/Admin/DashboardPage.php:238
-#: src/Admin/DashboardWidget.php:54
+#: src/Admin/DashboardPage.php:238 src/Admin/DashboardWidget.php:54
 msgid "From your kits"
 msgstr ""
 
@@ -732,9 +780,9 @@ msgstr ""
 msgid "Fix it"
 msgstr ""
 
-#: src/Admin/DashboardPage.php:289
-#: src/Admin/DashboardWidget.php:63
-msgid "Nothing to report yet. A kit adds a line here when it has something for you."
+#: src/Admin/DashboardPage.php:289 src/Admin/DashboardWidget.php:63
+msgid ""
+"Nothing to report yet. A kit adds a line here when it has something for you."
 msgstr ""
 
 #: src/Admin/DashboardPage.php:325
@@ -745,8 +793,7 @@ msgstr ""
 msgid "Install WooToolkit"
 msgstr ""
 
-#: src/Admin/DashboardPage.php:330
-#: src/Admin/DashboardPage.php:332
+#: src/Admin/DashboardPage.php:330 src/Admin/DashboardPage.php:332
 msgid "Switch on your first kit"
 msgstr ""
 
@@ -782,14 +829,12 @@ msgstr ""
 msgid "Request a kit"
 msgstr ""
 
-#: src/Admin/DashboardPage.php:364
-#: src/Admin/Menu.php:92
+#: src/Admin/DashboardPage.php:364 src/Admin/Menu.php:92
 #: src/Admin/Screen.php:86
 msgid "Help"
 msgstr ""
 
-#: src/Admin/DashboardPage.php:366
-#: src/Admin/HelpPage.php:199
+#: src/Admin/DashboardPage.php:366 src/Admin/HelpPage.php:199
 msgid "What's new in 2.0"
 msgstr ""
 
@@ -810,7 +855,9 @@ msgid "Open the WooToolkit dashboard"
 msgstr ""
 
 #: src/Admin/HelpPage.php:55
-msgid "Questions about the free kits are answered on the WordPress.org support forum."
+msgid ""
+"Questions about the free kits are answered on the WordPress.org support "
+"forum."
 msgstr ""
 
 #: src/Admin/HelpPage.php:56
@@ -818,16 +865,16 @@ msgid "Open the support forum"
 msgstr ""
 
 #: src/Admin/HelpPage.php:57
-msgid "Need a feature built for your store? Custom kits start at $500; we reply with questions or a quote."
+msgid ""
+"Need a feature built for your store? Custom kits start at $500; we reply "
+"with questions or a quote."
 msgstr ""
 
 #: src/Admin/HelpPage.php:59
 msgid "Request a custom kit"
 msgstr ""
 
-#: src/Admin/HelpPage.php:73
-#: src/Admin/Menu.php:88
-#: src/Admin/Screen.php:137
+#: src/Admin/HelpPage.php:73 src/Admin/Menu.php:88 src/Admin/Screen.php:137
 msgid "WooToolkit"
 msgstr ""
 
@@ -843,10 +890,8 @@ msgstr ""
 msgid "PHP"
 msgstr ""
 
-#. translators: 1: kits on, 2: registered kits
 #. translators: 1: step number, 2: number of steps
-#: src/Admin/HelpPage.php:78
-#: src/Admin/Screen.php:411
+#: src/Admin/HelpPage.php:78 src/Admin/Screen.php:411
 #, php-format
 msgid "%1$s of %2$s"
 msgstr ""
@@ -871,10 +916,8 @@ msgstr ""
 msgid "Block"
 msgstr ""
 
-#: src/Admin/HelpPage.php:80
-#: src/Admin/KitSettingsPage.php:277
-#: src/Admin/KitsPage.php:88
-#: src/Admin/KitsPage.php:431
+#: src/Admin/HelpPage.php:80 src/Admin/KitSettingsPage.php:277
+#: src/Admin/KitsPage.php:88 src/Admin/KitsPage.php:431
 msgid "Classic"
 msgstr ""
 
@@ -887,7 +930,10 @@ msgid "A kit is on but nothing changed on my store."
 msgstr ""
 
 #: src/Admin/HelpPage.php:108
-msgid "Open the kit's settings: most kits do nothing until you choose who or what they apply to. If the kit says it needs another kit, switch that one on too. Clear any page cache afterwards."
+msgid ""
+"Open the kit's settings: most kits do nothing until you choose who or what "
+"they apply to. If the kit says it needs another kit, switch that one on too. "
+"Clear any page cache afterwards."
 msgstr ""
 
 #: src/Admin/HelpPage.php:111
@@ -895,7 +941,10 @@ msgid "Do kits work with the block checkout?"
 msgstr ""
 
 #: src/Admin/HelpPage.php:112
-msgid "Yes. Every 2.0 kit works with the Cart and Checkout blocks and the classic shortcodes, and with HPOS order storage. Classic kits from 1.x work with the classic checkout only."
+msgid ""
+"Yes. Every 2.0 kit works with the Cart and Checkout blocks and the classic "
+"shortcodes, and with HPOS order storage. Classic kits from 1.x work with the "
+"classic checkout only."
 msgstr ""
 
 #: src/Admin/HelpPage.php:115
@@ -903,7 +952,10 @@ msgid "What are Classic kits?"
 msgstr ""
 
 #: src/Admin/HelpPage.php:116
-msgid "The kits from WooToolkit 1.x. Sites that used them keep them, with bug fixes only. Their settings are on their own screen, linked from each Classic kit's card and from Settings › Classic kits."
+msgid ""
+"The kits from WooToolkit 1.x. Sites that used them keep them, with bug fixes "
+"only. Their settings are on their own screen, linked from each Classic kit's "
+"card and from Settings › Classic kits."
 msgstr ""
 
 #: src/Admin/HelpPage.php:119
@@ -911,7 +963,9 @@ msgid "Can I move my settings to another site?"
 msgstr ""
 
 #: src/Admin/HelpPage.php:120
-msgid "Yes: Settings › Import and export downloads a settings file you can import on the other site. You see what changes before anything is saved."
+msgid ""
+"Yes: Settings › Import and export downloads a settings file you can import "
+"on the other site. You see what changes before anything is saved."
 msgstr ""
 
 #: src/Admin/HelpPage.php:154
@@ -958,8 +1012,7 @@ msgstr ""
 msgid "In a private window"
 msgstr ""
 
-#: src/Admin/HelpPage.php:169
-#: src/Admin/KitsPage.php:606
+#: src/Admin/HelpPage.php:169 src/Admin/KitsPage.php:606
 #: src/Admin/Screen.php:218
 msgid "(opens in a new tab)"
 msgstr ""
@@ -972,8 +1025,7 @@ msgstr ""
 msgid "Kits that are on come first"
 msgstr ""
 
-#: src/Admin/HelpPage.php:183
-#: src/Admin/Screen.php:422
+#: src/Admin/HelpPage.php:183 src/Admin/Screen.php:422
 msgid "No guide matches that search."
 msgstr ""
 
@@ -982,7 +1034,10 @@ msgid "Common questions"
 msgstr ""
 
 #: src/Admin/HelpPage.php:201
-msgid "Seven kits built for the block checkout and HPOS: Wholesale prices, Catalog mode, Request a quote, Checkout fields, Wishlist, Variation swatches and PDF invoices."
+msgid ""
+"Seven kits built for the block checkout and HPOS: Wholesale prices, Catalog "
+"mode, Request a quote, Checkout fields, Wishlist, Variation swatches and PDF "
+"invoices."
 msgstr ""
 
 #: src/Admin/HelpPage.php:202
@@ -1002,7 +1057,10 @@ msgid "Already bought WooToolkit Pro?"
 msgstr ""
 
 #: src/Admin/HelpPage.php:211
-msgid "Download WooToolkit Pro from your account on wootoolkit.com and install it under Plugins › Add New › Upload Plugin. Then enter your licence key under WooToolkit › Licence, and install your kits from the Kits page."
+msgid ""
+"Download WooToolkit Pro from your account on wootoolkit.com and install it "
+"under Plugins › Add New › Upload Plugin. Then enter your licence key under "
+"WooToolkit › Licence, and install your kits from the Kits page."
 msgstr ""
 
 #: src/Admin/HelpPage.php:212
@@ -1026,7 +1084,9 @@ msgid "Copy for support"
 msgstr ""
 
 #: src/Admin/KitSettingsPage.php:169
-msgid "Your settings could not be saved: the link has expired or you are not allowed to change this kit. Go back, reload the page and try again."
+msgid ""
+"Your settings could not be saved: the link has expired or you are not "
+"allowed to change this kit. Go back, reload the page and try again."
 msgstr ""
 
 #: src/Admin/KitSettingsPage.php:170
@@ -1037,10 +1097,8 @@ msgstr ""
 msgid "Breadcrumb"
 msgstr ""
 
-#: src/Admin/KitSettingsPage.php:211
-#: src/Admin/KitsPage.php:362
-#: src/Admin/Menu.php:90
-#: src/Admin/Screen.php:84
+#: src/Admin/KitSettingsPage.php:211 src/Admin/KitsPage.php:362
+#: src/Admin/Menu.php:90 src/Admin/Screen.php:84
 msgid "Kits"
 msgstr ""
 
@@ -1055,25 +1113,27 @@ msgstr ""
 #. translators: %s: kit name
 #: src/Admin/KitSettingsPage.php:254
 #, php-format
-msgid "%s is a Pro kit. Its settings appear here once it is installed and switched on."
+msgid ""
+"%s is a Pro kit. Its settings appear here once it is installed and switched "
+"on."
 msgstr ""
 
 #: src/Admin/KitSettingsPage.php:256
-msgid "There is no kit with that name on this site. It may have been removed, or the link is wrong."
+msgid ""
+"There is no kit with that name on this site. It may have been removed, or "
+"the link is wrong."
 msgstr ""
 
 #: src/Admin/KitSettingsPage.php:260
 msgid "Back to Kits"
 msgstr ""
 
-#: src/Admin/KitSettingsPage.php:275
-#: src/Admin/KitsPage.php:429
+#: src/Admin/KitSettingsPage.php:275 src/Admin/KitsPage.php:429
 #: src/Admin/Screen.php:111
 msgid "Free"
 msgstr ""
 
-#: src/Admin/KitSettingsPage.php:276
-#: src/Admin/KitSettingsPage.php:431
+#: src/Admin/KitSettingsPage.php:276 src/Admin/KitSettingsPage.php:431
 #: src/Admin/KitsPage.php:430
 msgid "Pro"
 msgstr ""
@@ -1090,33 +1150,29 @@ msgstr ""
 msgid "%s guide"
 msgstr ""
 
-#: src/Admin/KitSettingsPage.php:304
-#: src/Admin/KitsPage.php:325
-#: src/Admin/KitsPage.php:332
-#: src/Admin/KitsPage.php:561
-#: src/Admin/Screen.php:392
-#: src/Admin/SettingsPage.php:648
+#: src/Admin/KitSettingsPage.php:304 src/Admin/KitsPage.php:325
+#: src/Admin/KitsPage.php:332 src/Admin/KitsPage.php:561
+#: src/Admin/Screen.php:392 src/Admin/SettingsPage.php:648
 msgid "On"
 msgstr ""
 
-#: src/Admin/KitSettingsPage.php:304
-#: src/Admin/KitsPage.php:333
-#: src/Admin/KitsPage.php:565
-#: src/Admin/Screen.php:393
+#: src/Admin/KitSettingsPage.php:304 src/Admin/KitsPage.php:333
+#: src/Admin/KitsPage.php:565 src/Admin/Screen.php:393
 #: src/Admin/SettingsPage.php:648
 msgid "Off"
 msgstr ""
 
 #. translators: %s: kit name
-#: src/Admin/KitSettingsPage.php:322
-#: src/Admin/KitsPage.php:292
+#: src/Admin/KitSettingsPage.php:322 src/Admin/KitsPage.php:292
 #: src/Admin/Screen.php:399
 #, php-format
 msgid "%s is off."
 msgstr ""
 
 #: src/Admin/KitSettingsPage.php:325
-msgid "Shoppers do not see it and its code does not load. Its settings are kept, so switching it back on brings them back."
+msgid ""
+"Shoppers do not see it and its code does not load. Its settings are kept, so "
+"switching it back on brings them back."
 msgstr ""
 
 #: src/Admin/KitSettingsPage.php:345
@@ -1124,11 +1180,12 @@ msgid "Classic kits keep their own settings screen."
 msgstr ""
 
 #: src/Admin/KitSettingsPage.php:346
-msgid "This kit is from WooToolkit 1.x. It keeps working, with bug fixes only, and only with the classic cart and checkout."
+msgid ""
+"This kit is from WooToolkit 1.x. It keeps working, with bug fixes only, and "
+"only with the classic cart and checkout."
 msgstr ""
 
-#: src/Admin/KitSettingsPage.php:348
-#: src/Admin/Screen.php:417
+#: src/Admin/KitSettingsPage.php:348 src/Admin/Screen.php:417
 msgid "Open its settings"
 msgstr ""
 
@@ -1137,15 +1194,13 @@ msgid "It has no settings of its own."
 msgstr ""
 
 #. translators: %s: names of the kits it needs
-#: src/Admin/KitSettingsPage.php:375
-#: src/Admin/KitsPage.php:469
+#: src/Admin/KitSettingsPage.php:375 src/Admin/KitsPage.php:469
 #: src/Admin/Screen.php:401
 #, php-format
 msgid "Not running: it needs %s."
 msgstr ""
 
-#: src/Admin/KitSettingsPage.php:379
-#: src/Admin/KitsPage.php:472
+#: src/Admin/KitSettingsPage.php:379 src/Admin/KitsPage.php:472
 msgid "Switch it on"
 msgstr ""
 
@@ -1163,8 +1218,7 @@ msgstr ""
 msgid "From the %1$s kit. Shown here because it extends %2$s."
 msgstr ""
 
-#: src/Admin/KitSettingsPage.php:453
-#: src/Admin/SettingsPage.php:617
+#: src/Admin/KitSettingsPage.php:453 src/Admin/SettingsPage.php:617
 msgid "Save changes"
 msgstr ""
 
@@ -1193,8 +1247,7 @@ msgid "That kit is not installed."
 msgstr ""
 
 #. translators: %s: kit name
-#: src/Admin/KitsPage.php:292
-#: src/Admin/Screen.php:397
+#: src/Admin/KitsPage.php:292 src/Admin/Screen.php:397
 #, php-format
 msgid "%s is on."
 msgstr ""
@@ -1220,11 +1273,15 @@ msgid "Not installed"
 msgstr ""
 
 #: src/Admin/KitsPage.php:366
-msgid "Switch on the free kits you need. Pro kits add B2B, loyalty and conversion features."
+msgid ""
+"Switch on the free kits you need. Pro kits add B2B, loyalty and conversion "
+"features."
 msgstr ""
 
 #: src/Admin/KitsPage.php:368
-msgid "Switch on only what your store needs. A kit that is off loads no code. Changes save straight away."
+msgid ""
+"Switch on only what your store needs. A kit that is off loads no code. "
+"Changes save straight away."
 msgstr ""
 
 #: src/Admin/KitsPage.php:376
@@ -1248,8 +1305,7 @@ msgid "All collections"
 msgstr ""
 
 #. translators: 1: number of kits shown, 2: number of kits on
-#: src/Admin/KitsPage.php:395
-#: src/Admin/Screen.php:404
+#: src/Admin/KitsPage.php:395 src/Admin/Screen.php:404
 #, php-format
 msgid "%1$s kits shown · %2$s on"
 msgstr ""
@@ -1264,8 +1320,7 @@ msgstr ""
 msgid "Works with %s."
 msgstr ""
 
-#: src/Admin/KitsPage.php:493
-#: src/Admin/Screen.php:416
+#: src/Admin/KitsPage.php:493 src/Admin/Screen.php:416
 msgid "Try again"
 msgstr ""
 
@@ -1285,13 +1340,11 @@ msgstr ""
 msgid "Activate licence to install"
 msgstr ""
 
-#: src/Admin/KitsPage.php:544
-#: src/Admin/KitsPage.php:549
+#: src/Admin/KitsPage.php:544 src/Admin/KitsPage.php:549
 msgid "Get this kit"
 msgstr ""
 
-#: src/Admin/KitsPage.php:563
-#: src/Admin/Screen.php:394
+#: src/Admin/KitsPage.php:563 src/Admin/Screen.php:394
 msgid "On, waiting"
 msgstr ""
 
@@ -1309,7 +1362,6 @@ msgstr ""
 msgid "%s / year, or in the membership"
 msgstr ""
 
-#. translators: %s: yearly price, e.g. $49
 #: src/Admin/KitsPage.php:573
 msgid "In the membership"
 msgstr ""
@@ -1329,7 +1381,9 @@ msgstr ""
 #. translators: %d: number of Pro kits
 #: src/Admin/KitsPage.php:595
 #, php-format
-msgid "%d Pro kits for B2B, loyalty and conversion, installed from this page once your licence is active."
+msgid ""
+"%d Pro kits for B2B, loyalty and conversion, installed from this page once "
+"your licence is active."
 msgstr ""
 
 #: src/Admin/KitsPage.php:599
@@ -1340,8 +1394,7 @@ msgstr ""
 msgid "Just this kit"
 msgstr ""
 
-#: src/Admin/KitsPage.php:604
-#: src/Admin/KitsPage.php:615
+#: src/Admin/KitsPage.php:604 src/Admin/KitsPage.php:615
 msgid "/ year"
 msgstr ""
 
@@ -1376,11 +1429,14 @@ msgid "Buy on wootoolkit.com. You get a licence key by email."
 msgstr ""
 
 #: src/Admin/KitsPage.php:624
-msgid "Download WooToolkit Pro from your account and install it like any plugin."
+msgid ""
+"Download WooToolkit Pro from your account and install it like any plugin."
 msgstr ""
 
 #: src/Admin/KitsPage.php:625
-msgid "Enter your key under WooToolkit › Licence. Your kits then install from this page in one click."
+msgid ""
+"Enter your key under WooToolkit › Licence. Your kits then install from this "
+"page in one click."
 msgstr ""
 
 #: src/Admin/KitsPage.php:629
@@ -1395,8 +1451,7 @@ msgstr ""
 msgid "WooToolkit dashboard"
 msgstr ""
 
-#: src/Admin/Menu.php:89
-#: src/Admin/Screen.php:83
+#: src/Admin/Menu.php:89 src/Admin/Screen.php:83
 msgid "Dashboard"
 msgstr ""
 
@@ -1416,8 +1471,7 @@ msgstr ""
 msgid "Get WooToolkit Pro"
 msgstr ""
 
-#: src/Admin/Menu.php:96
-#: src/Admin/Screen.php:148
+#: src/Admin/Menu.php:96 src/Admin/Screen.php:148
 msgid "Get Pro"
 msgstr ""
 
@@ -1430,11 +1484,15 @@ msgid "Activate licence"
 msgstr ""
 
 #: src/Admin/Screen.php:251
-msgid "Your WooToolkit Pro licence has expired. Your Pro kits keep working; renew to install more kits and get updates."
+msgid ""
+"Your WooToolkit Pro licence has expired. Your Pro kits keep working; renew "
+"to install more kits and get updates."
 msgstr ""
 
 #: src/Admin/Screen.php:252
-msgid "WooToolkit Pro is installed, but no licence is active. Your Pro kits keep working; activate your licence to install more kits and get updates."
+msgid ""
+"WooToolkit Pro is installed, but no licence is active. Your Pro kits keep "
+"working; activate your licence to install more kits and get updates."
 msgstr ""
 
 #: src/Admin/Screen.php:395
@@ -1483,8 +1541,7 @@ msgstr ""
 msgid "Press Ctrl+C (or Cmd+C) to copy the selected text."
 msgstr ""
 
-#: src/Admin/SettingsPage.php:80
-#: src/Admin/SettingsPage.php:104
+#: src/Admin/SettingsPage.php:80 src/Admin/SettingsPage.php:104
 msgid "General"
 msgstr ""
 
@@ -1492,23 +1549,19 @@ msgstr ""
 msgid "Who can manage"
 msgstr ""
 
-#: src/Admin/SettingsPage.php:82
-#: src/Admin/SettingsPage.php:635
+#: src/Admin/SettingsPage.php:82 src/Admin/SettingsPage.php:635
 msgid "Classic kits"
 msgstr ""
 
-#: src/Admin/SettingsPage.php:83
-#: src/Admin/SettingsPage.php:158
+#: src/Admin/SettingsPage.php:83 src/Admin/SettingsPage.php:158
 msgid "Privacy and data"
 msgstr ""
 
-#: src/Admin/SettingsPage.php:84
-#: src/Admin/SettingsPage.php:685
+#: src/Admin/SettingsPage.php:84 src/Admin/SettingsPage.php:685
 msgid "Import and export"
 msgstr ""
 
-#: src/Admin/SettingsPage.php:85
-#: src/Admin/SettingsPage.php:177
+#: src/Admin/SettingsPage.php:85 src/Admin/SettingsPage.php:177
 msgid "Advanced"
 msgstr ""
 
@@ -1517,7 +1570,9 @@ msgid "WordPress dashboard widget"
 msgstr ""
 
 #: src/Admin/SettingsPage.php:110
-msgid "A small \"From your kits\" box on Dashboard › Home, for example quotes waiting for a price."
+msgid ""
+"A small \"From your kits\" box on Dashboard › Home, for example quotes "
+"waiting for a price."
 msgstr ""
 
 #: src/Admin/SettingsPage.php:116
@@ -1565,7 +1620,9 @@ msgid "Delete all WooToolkit data when the plugin is deleted"
 msgstr ""
 
 #: src/Admin/SettingsPage.php:165
-msgid "Off by default, so reinstalling keeps your settings, wishlists and invoice numbers. Orders, including quotes, are never deleted."
+msgid ""
+"Off by default, so reinstalling keeps your settings, wishlists and invoice "
+"numbers. Orders, including quotes, are never deleted."
 msgstr ""
 
 #: src/Admin/SettingsPage.php:182
@@ -1573,7 +1630,9 @@ msgid "Debug log"
 msgstr ""
 
 #: src/Admin/SettingsPage.php:183
-msgid "Kits write details to WooCommerce › Status › Logs (source \"wootoolkit\"). Turn on when support asks."
+msgid ""
+"Kits write details to WooCommerce › Status › Logs (source \"wootoolkit\"). "
+"Turn on when support asks."
 msgstr ""
 
 #: src/Admin/SettingsPage.php:213
@@ -1601,7 +1660,9 @@ msgid "Sorry, you are not allowed to reset settings."
 msgstr ""
 
 #: src/Admin/SettingsPage.php:540
-msgid "Settings for WooToolkit itself. Each kit's own settings are on its page under Kits."
+msgid ""
+"Settings for WooToolkit itself. Each kit's own settings are on its page "
+"under Kits."
 msgstr ""
 
 #: src/Admin/SettingsPage.php:544
@@ -1629,7 +1690,9 @@ msgid "Nothing was imported: that is not a WooToolkit settings file."
 msgstr ""
 
 #: src/Admin/SettingsPage.php:588
-msgid "Choose a settings file first. You will see what changes before anything is saved."
+msgid ""
+"Choose a settings file first. You will see what changes before anything is "
+"saved."
 msgstr ""
 
 #: src/Admin/SettingsPage.php:589
@@ -1641,7 +1704,9 @@ msgid "All kit settings are back to their defaults."
 msgstr ""
 
 #: src/Admin/SettingsPage.php:637
-msgid "The kits from WooToolkit 1.x keep working, with bug fixes only, and only with the classic cart and checkout."
+msgid ""
+"The kits from WooToolkit 1.x keep working, with bug fixes only, and only "
+"with the classic cart and checkout."
 msgstr ""
 
 #: src/Admin/SettingsPage.php:638
@@ -1653,11 +1718,16 @@ msgid "What WooToolkit sends outside your site"
 msgstr ""
 
 #: src/Admin/SettingsPage.php:670
-msgid "Wishlists and quotes are included in Tools › Export Personal Data and Erase Personal Data."
+msgid ""
+"Wishlists and quotes are included in Tools › Export Personal Data and Erase "
+"Personal Data."
 msgstr ""
 
 #: src/Admin/SettingsPage.php:686
-msgid "Copy your kit choices and settings to another store, for example from staging to live. Orders, customers, invoice numbers and the licence are not included."
+msgid ""
+"Copy your kit choices and settings to another store, for example from "
+"staging to live. Orders, customers, invoice numbers and the licence are not "
+"included."
 msgstr ""
 
 #: src/Admin/SettingsPage.php:690
@@ -1688,8 +1758,7 @@ msgstr ""
 msgid "Import these settings"
 msgstr ""
 
-#: src/Admin/SettingsPage.php:719
-#: src/Admin/SettingsPage.php:772
+#: src/Admin/SettingsPage.php:719 src/Admin/SettingsPage.php:772
 msgid "Cancel"
 msgstr ""
 
@@ -1717,8 +1786,7 @@ msgstr ""
 msgid "Every kit goes back to its defaults. Kits stay on or off as they are."
 msgstr ""
 
-#: src/Admin/SettingsPage.php:765
-#: src/Admin/SettingsPage.php:773
+#: src/Admin/SettingsPage.php:765 src/Admin/SettingsPage.php:773
 msgid "Reset settings"
 msgstr ""
 
@@ -1727,7 +1795,9 @@ msgid "Reset all kit settings?"
 msgstr ""
 
 #: src/Admin/SettingsPage.php:770
-msgid "Every kit's settings go back to their defaults. This can't be undone, so download a settings file first if you might want them back."
+msgid ""
+"Every kit's settings go back to their defaults. This can't be undone, so "
+"download a settings file first if you might want them back."
 msgstr ""
 
 #: src/Kit/Support.php:28
@@ -1741,11 +1811,17 @@ msgid "Catalog mode"
 msgstr ""
 
 #: src/Kits/CatalogMode/CatalogModeKit.php:38
-msgid "Hide prices and stop purchases for everyone, guests or retail customers, on all products or chosen ones. Add-to-cart links and the Store API are blocked too."
+msgid ""
+"Hide prices and stop purchases for everyone, guests or retail customers, on "
+"all products or chosen ones. Add-to-cart links and the Store API are blocked "
+"too."
 msgstr ""
 
 #: src/Kits/CatalogMode/CatalogModeKit.php:85
-msgid "Products in catalog mode can be browsed but not bought. WooCommerce refuses them everywhere, including direct add-to-cart links and the Store API. Store managers in wp-admin are not affected."
+msgid ""
+"Products in catalog mode can be browsed but not bought. WooCommerce refuses "
+"them everywhere, including direct add-to-cart links and the Store API. Store "
+"managers in wp-admin are not affected."
 msgstr ""
 
 #: src/Kits/CatalogMode/CatalogModeKit.php:90
@@ -1755,7 +1831,9 @@ msgstr ""
 #. translators: %s: name of the Wholesale prices kit
 #: src/Kits/CatalogMode/CatalogModeKit.php:93
 #, php-format
-msgid "\"Everyone except wholesale customers\" uses the Wholesale customer role from the %s kit."
+msgid ""
+"\"Everyone except wholesale customers\" uses the Wholesale customer role "
+"from the %s kit."
 msgstr ""
 
 #: src/Kits/CatalogMode/CatalogModeKit.php:94
@@ -1782,7 +1860,8 @@ msgid "Purchases"
 msgstr ""
 
 #: src/Kits/CatalogMode/CatalogModeKit.php:121
-msgid "Stop these products from being bought, and remove the Add to cart button"
+msgid ""
+"Stop these products from being bought, and remove the Add to cart button"
 msgstr ""
 
 #: src/Kits/CatalogMode/CatalogModeKit.php:127
@@ -1822,7 +1901,9 @@ msgid "Custom link"
 msgstr ""
 
 #: src/Kits/CatalogMode/ProductField.php:33
-msgid "Show this product in catalog mode when catalog mode is set to \"Chosen products\""
+msgid ""
+"Show this product in catalog mode when catalog mode is set to \"Chosen "
+"products\""
 msgstr ""
 
 #: src/Kits/CatalogMode/Rules.php:49
@@ -1879,23 +1960,46 @@ msgid "Checkout fields"
 msgstr ""
 
 #: src/Kits/CheckoutFields/CheckoutFieldsKit.php:41
-msgid "Rename, reorder, hide or require the checkout fields, and add your own (text, dropdown, checkbox, email, phone, number) in the Checkout block and the classic checkout. Answers are saved on the order and shown in wp-admin, emails and My Account."
+msgid ""
+"Rename, reorder, hide or require the checkout fields, and add your own "
+"(text, dropdown, checkbox, email, phone, number) in the Checkout block and "
+"the classic checkout. Answers are saved on the order and shown in wp-admin, "
+"emails and My Account."
 msgstr ""
 
 #: src/Kits/CheckoutFields/CheckoutFieldsKit.php:76
-msgid "Edit the built-in fields and add your own. Leave a label or placeholder empty to keep WooCommerce's. Extra fields work in the Checkout block and the classic checkout, are saved on the order (the same way for both), and are shown on the order screen, in order emails and on the customer's order pages."
+msgid ""
+"Edit the built-in fields and add your own. Leave a label or placeholder "
+"empty to keep WooCommerce's. Extra fields work in the Checkout block and the "
+"classic checkout, are saved on the order (the same way for both), and are "
+"shown on the order screen, in order emails and on the customer's order pages."
 msgstr ""
 
 #: src/Kits/CheckoutFields/CheckoutFieldsKit.php:83
-msgid "Extra fields here appear in the Checkout block's Contact information section and in the classic checkout's billing form. The email field can only be changed in the classic checkout: the Checkout block always shows it, with its own label."
+msgid ""
+"Extra fields here appear in the Checkout block's Contact information section "
+"and in the classic checkout's billing form. The email field can only be "
+"changed in the classic checkout: the Checkout block always shows it, with "
+"its own label."
 msgstr ""
 
 #: src/Kits/CheckoutFields/CheckoutFieldsKit.php:90
-msgid "Edits apply to both the billing and the shipping address, in every country (a country's own rules, such as no postcode, still apply to what you leave unchanged). Extra fields here are asked in both addresses. The Checkout block uses label, required, hidden and order, but not placeholders (it shows labels inside the inputs), and the country field cannot be hidden or made optional. Company, apartment and phone: required and hidden replace the visibility you set in the Checkout block's settings while this kit is on."
+msgid ""
+"Edits apply to both the billing and the shipping address, in every country "
+"(a country's own rules, such as no postcode, still apply to what you leave "
+"unchanged). Extra fields here are asked in both addresses. The Checkout "
+"block uses label, required, hidden and order, but not placeholders (it shows "
+"labels inside the inputs), and the country field cannot be hidden or made "
+"optional. Company, apartment and phone: required and hidden replace the "
+"visibility you set in the Checkout block's settings while this kit is on."
 msgstr ""
 
 #: src/Kits/CheckoutFields/CheckoutFieldsKit.php:97
-msgid "Extra fields here appear in the Checkout block's \"Additional order information\" section and after the order notes in the classic checkout. The order notes field can only be changed in the classic checkout; in the Checkout block, switch it on or off in the block's settings."
+msgid ""
+"Extra fields here appear in the Checkout block's \"Additional order "
+"information\" section and after the order notes in the classic checkout. The "
+"order notes field can only be changed in the classic checkout; in the "
+"Checkout block, switch it on or off in the block's settings."
 msgstr ""
 
 #: src/Kits/CheckoutFields/CheckoutFieldsKit.php:106
@@ -1903,11 +2007,31 @@ msgid "What the Checkout block cannot do"
 msgstr ""
 
 #: src/Kits/CheckoutFields/CheckoutFieldsKit.php:107
-msgid "WooCommerce's Checkout block (WooCommerce 11.2) has text, dropdown, checkbox and date fields only: a text area is a one-line input there, and email, phone and number fields are text inputs that are checked when the order is placed. In the Contact and Order sections, extra fields always come after the built-in fields; address fields, built-in and extra, follow the Order numbers. Placeholders, the email field and the order notes field are classic checkout only."
+msgid ""
+"WooCommerce's Checkout block (WooCommerce 11.2) has text, dropdown, checkbox "
+"and date fields only: a text area is a one-line input there, and email, "
+"phone and number fields are text inputs that are checked when the order is "
+"placed. In the Contact and Order sections, extra fields always come after "
+"the built-in fields; address fields, built-in and extra, follow the Order "
+"numbers. Placeholders, the email field and the order notes field are classic "
+"checkout only."
 msgstr ""
 
 #: src/Kits/CheckoutFields/ClassicCheckout.php:99
 msgid "Choose an option"
+msgstr ""
+
+#: src/Kits/CheckoutFields/CoreFields.php:109
+#: src/Kits/RequestAQuote/Submission.php:26
+msgid "Email address"
+msgstr ""
+
+#: src/Kits/CheckoutFields/CoreFields.php:117
+msgid "Order notes"
+msgstr ""
+
+#: src/Kits/CheckoutFields/CoreFields.php:118
+msgid "Notes about your order, e.g. special notes for delivery."
 msgstr ""
 
 #: src/Kits/CheckoutFields/Display.php:206
@@ -1964,8 +2088,7 @@ msgstr ""
 msgid "Checkbox"
 msgstr ""
 
-#: src/Kits/CheckoutFields/Fields.php:171
-#: templates/wishlist/wishlist.php:110
+#: src/Kits/CheckoutFields/Fields.php:171 templates/wishlist/wishlist.php:110
 msgid "Email"
 msgstr ""
 
@@ -2054,7 +2177,9 @@ msgid "Add field"
 msgstr ""
 
 #: src/Kits/CheckoutFields/SettingsField.php:296
-msgid "Reset this section to WooCommerce's defaults? Your edits and extra fields in it are removed (values already saved on orders stay)."
+msgid ""
+"Reset this section to WooCommerce's defaults? Your edits and extra fields in "
+"it are removed (values already saved on orders stay)."
 msgstr ""
 
 #: src/Kits/CheckoutFields/SettingsField.php:296
@@ -2111,10 +2236,8 @@ msgstr ""
 msgid "Customer note"
 msgstr ""
 
-#: src/Kits/PdfInvoices/Data.php:137
-#: templates/quote/quote.php:40
-#: templates/quote/quote.php:62
-#: templates/wishlist/wishlist.php:49
+#: src/Kits/PdfInvoices/Data.php:137 templates/quote/quote.php:40
+#: templates/quote/quote.php:62 templates/wishlist/wishlist.php:49
 #: templates/wishlist/wishlist.php:64
 msgid "Product"
 msgstr ""
@@ -2127,8 +2250,7 @@ msgstr ""
 msgid "Qty"
 msgstr ""
 
-#: src/Kits/PdfInvoices/Data.php:141
-#: templates/wishlist/wishlist.php:50
+#: src/Kits/PdfInvoices/Data.php:141 templates/wishlist/wishlist.php:50
 #: templates/wishlist/wishlist.php:71
 msgid "Price"
 msgstr ""
@@ -2149,8 +2271,7 @@ msgstr ""
 msgid "Shipping address"
 msgstr ""
 
-#: src/Kits/PdfInvoices/Documents.php:31
-#: src/Kits/PdfInvoices/Documents.php:32
+#: src/Kits/PdfInvoices/Documents.php:31 src/Kits/PdfInvoices/Documents.php:32
 msgid "Invoice"
 msgstr ""
 
@@ -2166,8 +2287,7 @@ msgstr ""
 msgid "Download invoice"
 msgstr ""
 
-#: src/Kits/PdfInvoices/Documents.php:43
-#: src/Kits/PdfInvoices/Documents.php:44
+#: src/Kits/PdfInvoices/Documents.php:43 src/Kits/PdfInvoices/Documents.php:44
 msgid "Packing slip"
 msgstr ""
 
@@ -2208,7 +2328,8 @@ msgid "Invoice %1$s, %2$s"
 msgstr ""
 
 #: src/Kits/PdfInvoices/OrderAdmin.php:110
-msgid "The invoice gets the next invoice number when it is first opened or sent."
+msgid ""
+"The invoice gets the next invoice number when it is first opened or sent."
 msgstr ""
 
 #: src/Kits/PdfInvoices/OrderAdmin.php:149
@@ -2254,7 +2375,10 @@ msgid "PDF invoices & packing slips"
 msgstr ""
 
 #: src/Kits/PdfInvoices/PdfInvoicesKit.php:38
-msgid "A PDF invoice with a sequential invoice number and a packing slip for every order. Open them from the order screen or the orders list, attach the invoice to order emails, and let customers download it from My Account."
+msgid ""
+"A PDF invoice with a sequential invoice number and a packing slip for every "
+"order. Open them from the order screen or the orders list, attach the "
+"invoice to order emails, and let customers download it from My Account."
 msgstr ""
 
 #: src/Kits/PdfInvoices/Settings.php:114
@@ -2266,7 +2390,12 @@ msgid "Completed order"
 msgstr ""
 
 #: src/Kits/PdfInvoices/Settings.php:135
-msgid "Open an invoice or packing slip from the order screen or the Actions column of the orders list. Invoices get the next invoice number the first time one is created for an order. The built-in fonts cover Western European languages; other characters are transliterated (for example Ł becomes L). The PDF invoices Pro kit adds full Unicode and right-to-left text."
+msgid ""
+"Open an invoice or packing slip from the order screen or the Actions column "
+"of the orders list. Invoices get the next invoice number the first time one "
+"is created for an order. The built-in fonts cover Western European "
+"languages; other characters are transliterated (for example Ł becomes L). "
+"The PDF invoices Pro kit adds full Unicode and right-to-left text."
 msgstr ""
 
 #: src/Kits/PdfInvoices/Settings.php:140
@@ -2294,7 +2423,9 @@ msgid "Logo"
 msgstr ""
 
 #: src/Kits/PdfInvoices/Settings.php:168
-msgid "A JPEG or PNG from the media library: its attachment id or URL. Leave empty to show the store name."
+msgid ""
+"A JPEG or PNG from the media library: its attachment id or URL. Leave empty "
+"to show the store name."
 msgstr ""
 
 #: src/Kits/PdfInvoices/Settings.php:170
@@ -2306,7 +2437,9 @@ msgid "Extra store details"
 msgstr ""
 
 #: src/Kits/PdfInvoices/Settings.php:177
-msgid "Shown under the store address (WooCommerce > Settings > General), e.g. VAT or company number."
+msgid ""
+"Shown under the store address (WooCommerce > Settings > General), e.g. VAT "
+"or company number."
 msgstr ""
 
 #: src/Kits/PdfInvoices/Settings.php:184
@@ -2314,7 +2447,8 @@ msgid "Footer text"
 msgstr ""
 
 #: src/Kits/PdfInvoices/Settings.php:185
-msgid "Shown at the bottom of every page, e.g. payment terms or a thank-you note."
+msgid ""
+"Shown at the bottom of every page, e.g. payment terms or a thank-you note."
 msgstr ""
 
 #: src/Kits/PdfInvoices/Settings.php:192
@@ -2334,7 +2468,9 @@ msgid "Customers"
 msgstr ""
 
 #: src/Kits/PdfInvoices/Settings.php:203
-msgid "Customers can download the invoice of a paid order from My Account and the order received page"
+msgid ""
+"Customers can download the invoice of a paid order from My Account and the "
+"order received page"
 msgstr ""
 
 #: src/Kits/RequestAQuote/Emails/CustomerQuoteEmail.php:22
@@ -2342,7 +2478,9 @@ msgid "Quote sent"
 msgstr ""
 
 #: src/Kits/RequestAQuote/Emails/CustomerQuoteEmail.php:23
-msgid "Sent to the customer with the quote and a link to pay for it, when you choose \"Send quote to customer\" on the order."
+msgid ""
+"Sent to the customer with the quote and a link to pay for it, when you "
+"choose \"Send quote to customer\" on the order."
 msgstr ""
 
 #: src/Kits/RequestAQuote/Emails/CustomerQuoteEmail.php:41
@@ -2388,8 +2526,7 @@ msgstr ""
 msgid "Quote"
 msgstr ""
 
-#: src/Kits/RequestAQuote/Frontend.php:139
-#: src/Kits/Wishlist/Frontend.php:592
+#: src/Kits/RequestAQuote/Frontend.php:139 src/Kits/Wishlist/Frontend.php:592
 #: src/Kits/Wishlist/Frontend.php:617
 msgid "Your session has expired. Please try again."
 msgstr ""
@@ -2442,17 +2579,23 @@ msgstr ""
 
 #: src/Kits/RequestAQuote/RequestAQuoteKit.php:31
 #: src/Kits/RequestAQuote/RequestAQuoteKit.php:70
-#: src/Kits/RequestAQuote/Statuses.php:60
-#: templates/quote/quote.php:83
+#: src/Kits/RequestAQuote/Statuses.php:60 templates/quote/quote.php:83
 msgid "Request a quote"
 msgstr ""
 
 #: src/Kits/RequestAQuote/RequestAQuoteKit.php:38
-msgid "Shoppers add products to a quote and send the request. Each quote is a WooCommerce order: set your prices, send it, and the customer pays through the normal pay-for-order page."
+msgid ""
+"Shoppers add products to a quote and send the request. Each quote is a "
+"WooCommerce order: set your prices, send it, and the customer pays through "
+"the normal pay-for-order page."
 msgstr ""
 
 #: src/Kits/RequestAQuote/RequestAQuoteKit.php:71
-msgid "Quote requests appear under WooCommerce > Orders with the status \"Quote requested\". Edit the products and prices, then choose \"Send quote to customer\" under Order actions. The customer gets an email with a link to pay. In Catalog mode, choose \"Add to quote\" as the button."
+msgid ""
+"Quote requests appear under WooCommerce > Orders with the status \"Quote "
+"requested\". Edit the products and prices, then choose \"Send quote to "
+"customer\" under Order actions. The customer gets an email with a link to "
+"pay. In Catalog mode, choose \"Add to quote\" as the button."
 msgstr ""
 
 #: src/Kits/RequestAQuote/RequestAQuoteKit.php:76
@@ -2493,6 +2636,14 @@ msgctxt "Order status"
 msgid "Quote sent"
 msgstr ""
 
+#. translators: %s: number of orders
+#: src/Kits/RequestAQuote/Statuses.php:95
+#, php-format
+msgid " <span class=\"count\">(%s)</span>"
+msgid_plural " <span class=\"count\">(%s)</span>"
+msgstr[0] ""
+msgstr[1] ""
+
 #: src/Kits/RequestAQuote/Statuses.php:165
 msgid "Send quote to customer again"
 msgstr ""
@@ -2513,10 +2664,6 @@ msgstr ""
 msgid "Last name"
 msgstr ""
 
-#: src/Kits/RequestAQuote/Submission.php:26
-msgid "Email address"
-msgstr ""
-
 #: src/Kits/RequestAQuote/Submission.php:28
 msgid "Company"
 msgstr ""
@@ -2525,8 +2672,7 @@ msgstr ""
 msgid "Message"
 msgstr ""
 
-#: src/Kits/RequestAQuote/Submission.php:42
-#: templates/quote/quote.php:31
+#: src/Kits/RequestAQuote/Submission.php:42 templates/quote/quote.php:31
 msgid "Your quote list is empty."
 msgstr ""
 
@@ -2556,7 +2702,9 @@ msgid "Store default (%s)"
 msgstr ""
 
 #: src/Kits/VariationSwatches/AttributeFields.php:68
-msgid "How this attribute is chosen on product pages. For colour and image swatches, set each term's colour or image under \"Configure terms\"."
+msgid ""
+"How this attribute is chosen on product pages. For colour and image "
+"swatches, set each term's colour or image under \"Configure terms\"."
 msgstr ""
 
 #: src/Kits/VariationSwatches/AttributeFields.php:75
@@ -2580,7 +2728,9 @@ msgstr ""
 
 #: src/Kits/VariationSwatches/AttributeFields.php:183
 #: src/Kits/VariationSwatches/AttributeFields.php:201
-msgid "Colour swatches use the colour (or the image when there is no colour); image swatches use the image."
+msgid ""
+"Colour swatches use the colour (or the image when there is no colour); image "
+"swatches use the image."
 msgstr ""
 
 #: src/Kits/VariationSwatches/AttributeFields.php:254
@@ -2602,7 +2752,9 @@ msgid "Custom attributes shown as"
 msgstr ""
 
 #: src/Kits/VariationSwatches/ProductField.php:52
-msgid "How this product's custom attributes are chosen on the product page. Global attributes use the swatch type set under Products > Attributes."
+msgid ""
+"How this product's custom attributes are chosen on the product page. Global "
+"attributes use the swatch type set under Products > Attributes."
 msgstr ""
 
 #. translators: %s: option name, e.g. "Red"
@@ -2639,13 +2791,19 @@ msgid "Variation swatches"
 msgstr ""
 
 #: src/Kits/VariationSwatches/VariationSwatchesKit.php:37
-msgid "Show colour, image and button swatches instead of variation dropdowns on product pages, with unavailable and out-of-stock options marked."
+msgid ""
+"Show colour, image and button swatches instead of variation dropdowns on "
+"product pages, with unavailable and out-of-stock options marked."
 msgstr ""
 
 #. translators: %s: link to Products > Attributes
 #: src/Kits/VariationSwatches/VariationSwatchesKit.php:72
 #, php-format
-msgid "Choose each attribute's swatch type (colour, image or buttons) under %s > Edit, then give its terms a colour or image under \"Configure terms\". Custom attributes typed on a product can be shown as buttons from the product's Attributes tab."
+msgid ""
+"Choose each attribute's swatch type (colour, image or buttons) under %s > "
+"Edit, then give its terms a colour or image under \"Configure terms\". "
+"Custom attributes typed on a product can be shown as buttons from the "
+"product's Attributes tab."
 msgstr ""
 
 #: src/Kits/VariationSwatches/VariationSwatchesKit.php:73
@@ -2685,7 +2843,9 @@ msgid "Tooltips"
 msgstr ""
 
 #: src/Kits/VariationSwatches/VariationSwatchesKit.php:112
-msgid "Show the option name above colour and image swatches on hover and keyboard focus"
+msgid ""
+"Show the option name above colour and image swatches on hover and keyboard "
+"focus"
 msgstr ""
 
 #: src/Kits/VariationSwatches/VariationSwatchesKit.php:118
@@ -2693,7 +2853,9 @@ msgid "Out-of-stock options"
 msgstr ""
 
 #: src/Kits/VariationSwatches/VariationSwatchesKit.php:119
-msgid "Options that exist but are out of stock. Options that do not exist with the other choices are always greyed out; choosing one clears the other choices."
+msgid ""
+"Options that exist but are out of stock. Options that do not exist with the "
+"other choices are always greyed out; choosing one clears the other choices."
 msgstr ""
 
 #: src/Kits/VariationSwatches/VariationSwatchesKit.php:121
@@ -2723,7 +2885,9 @@ msgid "Wholesale price (%s)"
 msgstr ""
 
 #: src/Kits/WholesalePrices/ProductFields.php:51
-msgid "Price for wholesale customers. Leave empty to use the category or store-wide wholesale discount."
+msgid ""
+"Price for wholesale customers. Leave empty to use the category or store-wide "
+"wholesale discount."
 msgstr ""
 
 #: src/Kits/WholesalePrices/ProductFields.php:138
@@ -2733,7 +2897,10 @@ msgstr ""
 
 #: src/Kits/WholesalePrices/ProductFields.php:140
 #: src/Kits/WholesalePrices/ProductFields.php:157
-msgid "Discount off the regular price for wholesale customers, for products in this category without their own wholesale price. Leave empty to use the store-wide discount."
+msgid ""
+"Discount off the regular price for wholesale customers, for products in this "
+"category without their own wholesale price. Leave empty to use the store-"
+"wide discount."
 msgstr ""
 
 #: src/Kits/WholesalePrices/ProductFields.php:203
@@ -2741,13 +2908,18 @@ msgid "Wholesale order"
 msgstr ""
 
 #: src/Kits/WholesalePrices/WholesalePricesKit.php:37
-msgid "Give customers with the Wholesale customer role their own prices: per product, per category or store-wide."
+msgid ""
+"Give customers with the Wholesale customer role their own prices: per "
+"product, per category or store-wide."
 msgstr ""
 
 #. translators: %s: link to the Users screen
 #: src/Kits/WholesalePrices/WholesalePricesKit.php:72
 #, php-format
-msgid "Customers with the Wholesale customer role see wholesale prices. Assign the role under %s. Each product can have its own wholesale price (General tab, or per variation), and each product category its own discount."
+msgid ""
+"Customers with the Wholesale customer role see wholesale prices. Assign the "
+"role under %s. Each product can have its own wholesale price (General tab, "
+"or per variation), and each product category its own discount."
 msgstr ""
 
 #: src/Kits/WholesalePrices/WholesalePricesKit.php:73
@@ -2759,7 +2931,10 @@ msgid "Store-wide wholesale discount (%)"
 msgstr ""
 
 #: src/Kits/WholesalePrices/WholesalePricesKit.php:80
-msgid "Used for products that have no wholesale price of their own and no category discount. Leave empty or 0 to charge wholesale customers the regular price for those products."
+msgid ""
+"Used for products that have no wholesale price of their own and no category "
+"discount. Leave empty or 0 to charge wholesale customers the regular price "
+"for those products."
 msgstr ""
 
 #: src/Kits/WholesalePrices/WholesalePricesKit.php:92
@@ -2768,17 +2943,6 @@ msgstr ""
 
 #: src/Kits/WholesalePrices/WholesalePricesKit.php:93
 msgid "Show the retail price crossed out next to the wholesale price"
-msgstr ""
-
-#: src/Kits/Wishlist/Account.php:75
-#: src/Kits/Wishlist/Frontend.php:235
-#: src/Kits/Wishlist/Frontend.php:415
-#: src/Kits/Wishlist/Store.php:156
-#: src/Kits/Wishlist/WishlistKit.php:34
-#: src/Kits/Wishlist/WishlistKit.php:54
-#: assets/js/wishlist-blocks.js:10
-#: assets/js/wishlist-blocks.js:38
-msgid "Wishlist"
 msgstr ""
 
 #: src/Kits/Wishlist/Frontend.php:187
@@ -2809,8 +2973,7 @@ msgstr ""
 msgid "Out of stock"
 msgstr ""
 
-#: src/Kits/Wishlist/Frontend.php:551
-#: src/Kits/Wishlist/WishlistKit.php:123
+#: src/Kits/Wishlist/Frontend.php:551 src/Kits/Wishlist/WishlistKit.php:123
 #: templates/wishlist/wishlist.php:52
 msgid "Add to cart"
 msgstr ""
@@ -2830,13 +2993,13 @@ msgid "Product removed from your wishlist."
 msgstr ""
 
 #: src/Kits/Wishlist/Guest.php:66
-msgid "Too many wishlists were started from your network. Please try again later or log in."
+msgid ""
+"Too many wishlists were started from your network. Please try again later or "
+"log in."
 msgstr ""
 
-#: src/Kits/Wishlist/Maintenance.php:118
-#: src/Kits/Wishlist/Maintenance.php:133
-#: src/Kits/Wishlist/Maintenance.php:157
-#: src/Kits/Wishlist/Store.php:52
+#: src/Kits/Wishlist/Maintenance.php:118 src/Kits/Wishlist/Maintenance.php:133
+#: src/Kits/Wishlist/Maintenance.php:157 src/Kits/Wishlist/Store.php:52
 msgid "Wishlists"
 msgstr ""
 
@@ -2848,8 +3011,7 @@ msgstr ""
 msgid "Please log in to use the wishlist."
 msgstr ""
 
-#: src/Kits/Wishlist/Rest.php:195
-#: src/Kits/Wishlist/Store.php:317
+#: src/Kits/Wishlist/Rest.php:195 src/Kits/Wishlist/Store.php:317
 msgid "This wishlist does not exist."
 msgstr ""
 
@@ -2877,13 +3039,11 @@ msgstr ""
 msgid "Text only"
 msgstr ""
 
-#: src/Kits/Wishlist/Settings.php:83
-#: src/Kits/Wishlist/WishlistKit.php:91
+#: src/Kits/Wishlist/Settings.php:83 src/Kits/Wishlist/WishlistKit.php:91
 msgid "Add to wishlist"
 msgstr ""
 
-#: src/Kits/Wishlist/Settings.php:91
-#: src/Kits/Wishlist/WishlistKit.php:98
+#: src/Kits/Wishlist/Settings.php:91 src/Kits/Wishlist/WishlistKit.php:98
 msgid "In your wishlist"
 msgstr ""
 
@@ -2904,11 +3064,16 @@ msgid "Your wishlist is full. Remove a product to add another."
 msgstr ""
 
 #: src/Kits/Wishlist/WishlistKit.php:41
-msgid "Shoppers save products to a wishlist with a heart on product pages and in the shop, as guests or logged in, and share it with a read-only link."
+msgid ""
+"Shoppers save products to a wishlist with a heart on product pages and in "
+"the shop, as guests or logged in, and share it with a read-only link."
 msgstr ""
 
 #: src/Kits/Wishlist/WishlistKit.php:55
-msgid "Add the counter to your header with the \"Wishlist counter\" block or the [wootoolkit_wishlist_count] shortcode. Put a heart anywhere with [wootoolkit_wishlist_button id=\"123\"]."
+msgid ""
+"Add the counter to your header with the \"Wishlist counter\" block or the "
+"[wootoolkit_wishlist_count] shortcode. Put a heart anywhere with "
+"[wootoolkit_wishlist_button id=\"123\"]."
 msgstr ""
 
 #: src/Kits/Wishlist/WishlistKit.php:60
@@ -2916,7 +3081,10 @@ msgid "Wishlist page"
 msgstr ""
 
 #: src/Kits/Wishlist/WishlistKit.php:61
-msgid "The page with the Wishlist block or the [wootoolkit_wishlist] shortcode. Exclude it from page caching if your cache plugin does not do that automatically."
+msgid ""
+"The page with the Wishlist block or the [wootoolkit_wishlist] shortcode. "
+"Exclude it from page caching if your cache plugin does not do that "
+"automatically."
 msgstr ""
 
 #: src/Kits/Wishlist/WishlistKit.php:69
@@ -2944,7 +3112,9 @@ msgid "Guests"
 msgstr ""
 
 #: src/Kits/Wishlist/WishlistKit.php:105
-msgid "Let visitors who are not logged in keep a wishlist (merged into their account when they log in)"
+msgid ""
+"Let visitors who are not logged in keep a wishlist (merged into their "
+"account when they log in)"
 msgstr ""
 
 #: src/Kits/Wishlist/WishlistKit.php:111
@@ -2956,7 +3126,9 @@ msgid "days after their last change"
 msgstr ""
 
 #: src/Kits/Wishlist/WishlistKit.php:124
-msgid "Remove a product from the wishlist when it is added to the cart from the wishlist page"
+msgid ""
+"Remove a product from the wishlist when it is added to the cart from the "
+"wishlist page"
 msgstr ""
 
 #: src/Kits/Wishlist/WishlistKit.php:130
@@ -3002,7 +3174,10 @@ msgstr ""
 
 #: templates/emails/plain/wootoolkit-new-quote.php:23
 #: templates/emails/wootoolkit-new-quote.php:26
-msgid "Check the products and set your prices in the order, then choose \"Send quote to customer\" under Order actions. The customer gets the quote by email with a link to pay for it."
+msgid ""
+"Check the products and set your prices in the order, then choose \"Send "
+"quote to customer\" under Order actions. The customer gets the quote by "
+"email with a link to pay for it."
 msgstr ""
 
 #: templates/emails/wootoolkit-customer-quote.php:30
@@ -3016,22 +3191,21 @@ msgstr ""
 #. translators: %s: quote number
 #: templates/quote/quote.php:27
 #, php-format
-msgid "Thank you. We have received your quote request #%s and will email you our quote."
+msgid ""
+"Thank you. We have received your quote request #%s and will email you our "
+"quote."
 msgstr ""
 
-#: templates/quote/quote.php:33
-#: templates/wishlist/wishlist.php:39
+#: templates/quote/quote.php:33 templates/wishlist/wishlist.php:39
 msgid "Return to shop"
 msgstr ""
 
-#: templates/quote/quote.php:41
-#: templates/quote/quote.php:65
+#: templates/quote/quote.php:41 templates/quote/quote.php:65
 #: templates/quote/quote.php:66
 msgid "Quantity"
 msgstr ""
 
-#: templates/quote/quote.php:42
-#: templates/wishlist/wishlist.php:54
+#: templates/quote/quote.php:42 templates/wishlist/wishlist.php:54
 msgid "Remove item"
 msgstr ""
 
@@ -3058,15 +3232,16 @@ msgid "Send quote request"
 msgstr ""
 
 #: templates/wishlist/wishlist.php:35
-msgid "This wishlist is not available. The link may have expired, or sharing was turned off."
+msgid ""
+"This wishlist is not available. The link may have expired, or sharing was "
+"turned off."
 msgstr ""
 
 #: templates/wishlist/wishlist.php:37
 msgid "Your wishlist is empty. Tap the heart on any product to save it here."
 msgstr ""
 
-#: templates/wishlist/wishlist.php:51
-#: templates/wishlist/wishlist.php:78
+#: templates/wishlist/wishlist.php:51 templates/wishlist/wishlist.php:78
 msgid "Stock"
 msgstr ""
 
@@ -3089,7 +3264,8 @@ msgid "Remove %s from your wishlist"
 msgstr ""
 
 #: templates/wishlist/wishlist.php:106
-msgid "Share your wishlist (anyone with the link can see it, but not change it)"
+msgid ""
+"Share your wishlist (anyone with the link can see it, but not change it)"
 msgstr ""
 
 #: templates/wishlist/wishlist.php:109
@@ -3108,30 +3284,24 @@ msgstr ""
 msgid "Log in to keep it in your account."
 msgstr ""
 
-#: assets/js/quote-block.js:10
-msgid "Quote list and request form"
+#. Plugin Name of the plugin/theme
+msgid "B2B & Wholesale Kits for WooCommerce – WooToolkit"
 msgstr ""
 
-#: assets/js/quote-block.js:11
-msgid "The products a shopper added to their quote, and the form to request it."
+#. Plugin URI of the plugin/theme
+msgid "https://wootoolkit.com/"
 msgstr ""
 
-#: assets/js/quote-block.js:19
-msgid "Quote list and request form. Shoppers see the products they added to their quote here, with the form to send the request."
+#. Description of the plugin/theme
+msgid ""
+"B2B tools for WooCommerce — wholesale prices, request a quote and catalog "
+"mode — plus the Classic kits."
 msgstr ""
 
-#: assets/js/wishlist-blocks.js:11
-msgid "The shopper's wishlist: image, name, price, stock, add to cart and remove, with a share link."
+#. Author of the plugin/theme
+msgid "MagniGenie"
 msgstr ""
 
-#: assets/js/wishlist-blocks.js:19
-msgid "Wishlist. Shoppers see the products they saved here."
-msgstr ""
-
-#: assets/js/wishlist-blocks.js:29
-msgid "Wishlist counter"
-msgstr ""
-
-#: assets/js/wishlist-blocks.js:30
-msgid "A heart with the number of products on the shopper's wishlist, linking to the wishlist page. For headers."
+#. Author URI of the plugin/theme
+msgid "https://www.magnigenie.com/"
 msgstr ""
